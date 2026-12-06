@@ -1,5 +1,5 @@
 {
-  "name": "yangiyil-bot",
+  "name": "cool-sunset-7d00yangiyil-bot",
   "main": "bot-worker (2).js",
   "compatibility_date": "2026-01-01",
   "d1_databases": [{ "binding": "DB", "database_name": "yangiyil-db" }]
