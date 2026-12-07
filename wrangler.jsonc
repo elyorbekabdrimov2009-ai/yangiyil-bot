@@ -1,6 +1,6 @@
 {
   "name": "cool-sunset-7d00yangiyil-bot",
-  "main": "yangiyil-bot-v4 (1) (1).js",
+  "main": "bot5.js",
   "compatibility_date": "2026-01-01",
   "d1_databases": [{ "binding": "DB", "database_name": "yangiyil-db" }]
 }
